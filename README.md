@@ -531,4 +531,4 @@ This is a **research implementation** demonstrating:
 
 **Built with:** PyTorch 2.7.1 | CUDA 11.8 | Transformers 4.57.1
 
-**Questions?** Open an issue on GitHub or contact [your email]
+**Questions?** Open an issue on GitHub or contact divyang4481@gmail.com
